@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+.env/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS/editor junk
+.DS_Store
+*.swp
+*.swo
+

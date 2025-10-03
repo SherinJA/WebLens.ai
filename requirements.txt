@@ -1,0 +1,14 @@
+langchain
+langchain-google-genai
+langgraph
+ddgs
+asyncio
+requests
+beautifulsoup4
+numpy
+duckduckgo-search
+langchain-tavily
+python-dotenv
+langchain_community
+pyppeteer
+langchain-google-vertexai
